@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Toggling</title>
+  <style>
+    #box {
+      width: 200px;
+      height: 200px;
+      background-color: lightblue;
+      margin-bottom: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .active {
+      background-color: orange;
+      border: 4px solid red;
+      
+    }
+     .highlight {
+    background-color: orange;
+    border: 4px solid red;
+  }
+  </style>
+</head>
+<body>
+
+  <div id="box"></div>
+  <button id="toggleBtn">Toggle Class</button>
+
+  <script>
+    const box = document.getElementById("box");
+    const btn = document.getElementById("toggleBtn");
+
+    btn.addEventListener("click", function () {
+      box.classList.toggle("active"); // 🔁 Toggle class on click
+    });
+  </script>
+
+<button onclick="addClass()">Add Class</button>
+<div id="box" style="width:200px;height:200px;background-color:lightblue;"></div>
+
+<script>
+  function addClass() {
+    const box = document.getElementById("box");
+    box.classList.add("highlight");
+  }
+</script>
+<button onclick="removeClass()">Remove Class</button>
+<div id="box" style="width:200px;height:200px;"></div>
+
+<script>
+  function removeClass() {
+    const box = document.getElementById("box");
+    box.classList.remove("highlight");
+  }
+</script>
+
+
+
+
+
+</body>
+</html>

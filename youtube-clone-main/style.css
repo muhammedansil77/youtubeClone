@@ -1,0 +1,45 @@
+
+.iconss span{
+    display: none;
+}
+@media screen and ( max-width:846px){
+    .nnn{
+        display: none;
+    }
+        .iconss span{
+   
+     display: block;
+}
+   
+    
+
+
+}
+.haed{
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    align-items: center;
+}
+.iconss{
+    padding-right: 30px;
+    display: flex;
+    gap: 20px;
+    
+}
+.nnn input{
+    width: 300px;
+    border-radius: 10px;
+}
+.iconss i {
+   font-size: 32px;
+}
+.col img {
+    transition: transform 0.5s;
+    cursor: pointer;
+}
+.col img:hover{
+    transform: scale(0.9);
+
+}
+

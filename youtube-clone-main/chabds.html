@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #mig{
+            width: 200px;
+            height: 200px;
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div id="mig"></div>
+    <button onclick="changecolor()">click</button>
+    <script>
+        let color =["red","yellow","blue","red"];
+        let index=0;
+        function changecolor(){
+            const box = document.getElementById("mig");
+            
+            
+            if (index<color.length) {
+                box.style.backgroundColor = color[index];
+                index++;
+                
+            }else{
+                index=0;
+                box.style.backgroundColor = color[index];
+                index++;
+            }
+
+            
+        }
+
+    </script>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scroll Event Demo</title>
+  <style>
+    body {
+      height: 2000px; /* to allow scrolling */
+      margin: 0;
+    }
+    header {
+      position: fixed;
+      width: 100%;
+      height: 60px;
+      background-color: lightblue;
+      color: black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      top: 0;
+      transition: background-color 0.3s;
+    }
+    #my{
+      background-color: black;
+      color: aqua;
+    }
+    #kooo{
+      width: 200px;
+      height: 200px;
+      background-color:black;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="mainHeader">Scroll down!</header>
+
+  <script>
+    const header = document.getElementById("mainHeader");
+
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 100) {
+        header.style.backgroundColor = "orange";
+      } else {
+        header.style.backgroundColor = "lightblue";
+      }
+    });
+  </script>
+  <button id="my">Click me</button>
+
+<script>
+  let but = document.getElementById("my");
+
+  but.addEventListener("click", function () {
+    // Red color with 50% opacity
+    but.style.backgroundColor = "rgba(255, 0, 0, 0.5)";
+  });
+</script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Change Button Text</title>
+</head>
+<body>
+
+ <button id="myBtn" onclick="changeText()">Click me</button>
+
+  <script>
+    function changeText() {
+      const button = document.getElementById("myBtn");
+      button.innerHTML = "Clicked!";
+        button.innerHTML = "red";
+    }
+  </script>
+  <div id="kooo"></div>
+  <button id="mubb"> cloooo</button>
+  <script>
+    let div = document.getElementById("kooo");
+    let butt = document.getElementById("mubb");
+    butt.addEventListener("click",function(){
+      div.innerHTML = "<h1>jdhjdshj</h1>";
+    })
+  </script>
+
+</body>
+</html>
+
+
+
+</body>
+</html>
+
+
+</body>
+</html>
